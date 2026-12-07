@@ -1,27 +1,94 @@
 {
-  "updated": "2026-12-03T23:04:31+08:00",
+  "updated": "2026-12-07T09:05:56+08:00",
+  "built_at": "2026-12-07T09:05:56+08:00",
   "items": [
+    {
+      "date": "2026-12-07",
+      "date_label": "2026年12月7日",
+      "title": "南華早報引 Docklands Research：香港學生宿舍租金按年升9%，高於倫敦及悉尼（單一來源）",
+      "summary": "南華早報（2026-12-07 07:00 HKT，單一來源）引房地產經濟顧問 Docklands Research 稱，香港學生宿舍租金按年升9%，同期倫敦升1.5%、悉尼升1.4%、美國升1.1%；都柏林因每年2%租金上限而「無實質租金升幅」。報道並稱新增供應或令租金升勢放緩。以上數字僅見該報道轉述，未取得報告原文；不當作成交租金。",
+      "source": "南華早報（轉述 Docklands Research） 2026-12-07",
+      "url": "https://www.scmp.com/business/article/3377009/can-hong-kongs-student-housing-boom-keep-growing-supply-starts-build",
+      "source_date": "2026-12-07",
+      "source_date_label": "南華早報 2026-12-07（單一來源）",
+      "bucket": "口徑",
+      "single_source": true,
+      "auto": false
+    },
+    {
+      "date": "2026-12-04",
+      "date_label": "2026年12月4日",
+      "title": "星島：業界促為中學生宿舍立法釐清監護權　議員倡跨部門聯合執法（單一來源）",
+      "summary": "星島頭條《每日雜誌》（2026-12-04，單一來源）續報私營中學生宿舍及寄宿中心規管問題，指本港目前並無針對中學生宿舍的專門發牌制度及法定監護人授權機制。青舍創辦人林偉文指現時須確保單位沒有僭建，且單個單位居住人數不超過11人，否則須申請床位寓所牌照；並促請立法或推出指引釐清監護責任。香港青年及學生公寓協會創始人王葉舟認為專上與中小學生宿舍應分層規管。教育界立法會議員鄧飛促請涉及多條法例的投訴啟動跨部門聯合執法；業界籌組學生住宿行業聯會、預計2027年初成立並制訂自律守則，與12月3日報道相同，不另作新事實。文內寄宿中心月費約1.5萬至2萬元、「寄宿家庭」收入示例屬記者訪查／估算，非成交租金，不入成交表。",
+      "source": "星島頭條 2026-12-04",
+      "url": "https://www.stheadline.com/society/3644142/%E6%AF%8F%E6%97%A5%E9%9B%9C%E8%AA%8C%E7%95%99%E5%AD%B8%E9%A6%99%E6%B8%AF%E5%B8%B6%E5%8B%95%E4%B8%AD%E5%AD%B8%E7%94%9F%E5%AE%BF%E8%88%8D%E6%B9%A7%E7%8F%BE-%E6%A5%AD%E7%95%8C%E6%91%B8%E7%9D%80%E7%9F%B3%E9%A0%AD%E9%81%8E%E6%B2%B3%E4%BF%83%E7%AB%8B%E6%B3%95%E9%87%90%E6%B8%85%E7%9B%A3%E8%AD%B7%E6%AC%8A-%E8%AD%B0%E5%93%A1%E5%80%A1%E5%BB%BA%E8%B7%A8%E9%83%A8%E9%96%80%E8%81%AF%E5%90%88%E5%9F%B7%E6%B3%95%E6%A9%9F%E5%88%B6",
+      "source_date": "2026-12-04",
+      "source_date_label": "星島頭條 2026-12-04（單一來源）",
+      "bucket": "政策",
+      "single_source": true,
+      "auto": false
+    },
     {
       "date": "2026-12-03",
       "date_label": "2026年12月3日",
-      "title": "業界擬籌組學生住宿行業聯會 制訂自律守則",
-      "summary": "自動收錄標題，開連結核對原文。成交金額未核實前不會寫入成交表。",
-      "source": "星島頭條",
-      "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQOHNQYlFfTGpZajNJTGpnY1poQnQyMllpeEdWZjdpUlJ6TnpaTC0yNDduSHloejlGeFMyMDlVc3FYSVpGQlJUYjhQQWNJU2xscTlNVXJrZ2ttSkhVbFR5M3N5UHN5N0VTU1c5VndyS2RsTnh1YmFDdzBYMjBYZDlWUHZ3Sl9pNUZYczR2WE93WU5KQ1V2eWliVGRpQU9MazlYWnJWYVhNN2VCLVRoTVdRNGFyWUh3djJ1S25FTUhmaDluTUpDejlTMjFGdm5ya09GN1Q3SC1aUVc4eW1ycWdiRERPS2RTbW9PZ2MxVmFwVng1eDhyakVRZF9OSWo4bHp0emFvYTlRQlUxc3JYMEtpV1VzWUFVYzJvQmprQVRSRnZKU05laHhTc3FQdFhlTWZ1TEFGTlljYlpHLVROY2NkT2J6aXE?oc=5",
+      "title": "紅磡蕪湖街32號1–3樓及天台營運中學生宿舍易手（利嘉閣轉述註冊價合共HK$3,980萬；30床）",
+      "summary": "BONARD（2026-12-03）稱高力已完成出售紅磡蕪湖街32號已翻新、營運中學生宿舍，涵蓋1至3樓及天台，30個床位、樓面4,539平方呎；該文未披露買家、賣方及成交價。未取得高力原文新聞稿。利嘉閣成交頁轉述土地註冊處（註冊日2026-12-03）：1樓及2樓各HK$1,281.7萬（實用1,442呎，每呎HK$8,886；備忘錄26120301190058、26120301190065），3樓HK$1,416.6萬（實用1,442呎，每呎HK$9,821；備忘錄26120301190079）；合約日期均為2026-11-18。三層代價合計HK$3,980萬；三層實用面積合計4,326呎。樓面4,539呎（BONARD，1–3樓及天台）與實用合共4,326呎（利嘉閣）並列，不平均，故不計算單一呎價。利嘉閣另列物業為私人住宅、1952年入伙、樓齡74年、全幢3個單位，鄰近黃埔站（稱步行約3至4分鐘）。屬分層（1–3樓及天台）而非典型全幢機構盤。公開站新發現成交先入「待你批核」，待 FINAL CHECK 後才入正式成交表。",
+      "source": "BONARD／利嘉閣（轉述土地註冊處） 2026-12-03",
+      "url": "https://www.bonard.com/insights/deals-student-residence-changes-hands-in-hung-hom",
+      "url2": "https://www.ricacorp.com/zh-hk/property/transaction/estate/%E8%95%AA%E6%B9%96%E8%A1%9732%E8%99%9F-single-%E7%B4%85%E7%A3%A1-hma-hk",
+      "url2_label": "利嘉閣（轉述土地註冊處） 2026-12-03",
       "source_date": "2026-12-03",
-      "source_date_label": "星島頭條 2026-12-03",
-      "auto": true
+      "source_date_label": "BONARD、利嘉閣 2026-12-03",
+      "bucket": "新成交",
+      "deal_ids": [
+        "deal-202611-wuhu32"
+      ],
+      "single_source": false,
+      "auto": false
     },
     {
-      "date": "2026-11-16",
-      "date_label": "2026年11月16日",
-      "title": "紅磡寶其利街全幢學生宿舍連租約放售 意向價1.9億",
-      "summary": "自動收錄標題，開連結核對原文。成交金額未核實前不會寫入成交表。",
-      "source": "香港文匯報",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1lS212VTdDZW4zOUVMWWVMMm5xZ3F2NldVbi1EQ2lRejg2NXByanFCaHlYTkFPV0JWMjVRWVJJZktEcWV3dG91TXB1bHFBM0pUa1NOWHlIQWdYLUd3ZExHLTJtOGtfV1QwcFZBU3J1THV5ZzFkVXBN?oc=5",
-      "source_date": "2026-11-16",
-      "source_date_label": "香港文匯報 2026-11-16",
-      "auto": true
+      "date": "2026-12-03",
+      "date_label": "2026年12月3日",
+      "title": "九龍城道42–46號奧斯酒店全幢以約3.2億易手 善水資本承接、料改學生宿舍（媒體價；單一來源）",
+      "summary": "星島頭條（2026-12-03，單一來源）稱投資者鍾偉棠沽售九龍城道42至46號奧斯酒店全幢，作價逾HK$3.2億，同文其後稱最終減價至約HK$3.2億成交；151間客房，佔地面積約3,100平方呎、總樓面約2.8萬平方呎，每間實用約120平方呎；平均每房約HK$212萬、呎價約HK$1.14萬。報道稱早前以HK$5億放售。較早放售報道（易發睇樓團 2025-11-20 轉述高力）稱市值約HK$5億、樓高21層、距土瓜灣站入口約200米。據了解少部分房間已作為學生宿舍，物業連酒店牌照出售。買家為總部設於香港的私募基金 Temple Water（善水資本），由張堃（Cliff Zhang）等人於2018年創辦。擬改裝為學生宿舍屬該報道「料改裝」，未見買家或賣方公告，亦未見土地註冊處紀錄；成交月份未列明。價格按媒體價入表，標「單一來源」。",
+      "source": "星島頭條 2026-12-03",
+      "url": "https://www.stheadline.com/realtime-property/3643642/%E4%B9%9D%E9%BE%8D%E5%9F%8E%E5%A5%A7%E6%96%AF%E9%85%92%E5%BA%97%E9%80%BE3%E5%84%84%E6%98%93%E6%89%8B-%E5%96%84%E6%B0%B4%E8%B3%87%E6%9C%AC%E6%89%BF%E6%8E%A5-%E6%96%99%E6%94%B9%E5%AD%B8%E7%94%9F%E5%AE%BF%E8%88%8D",
+      "source_date": "2026-12-03",
+      "source_date_label": "星島頭條 2026-12-03（單一來源）",
+      "bucket": "新成交",
+      "deal_ids": [
+        "deal-202612-ohotel"
+      ],
+      "single_source": true,
+      "auto": false
+    },
+    {
+      "date": "2026-12-03",
+      "date_label": "2026年12月3日",
+      "title": "上環高陞街11–13號MOETOWN全幢酒店傳以約2億銀主盤易手（傳聞；改宿舍屬市場意見）",
+      "summary": "香港01、信報（2026-12-03）稱上環高陞街11至13號MOETOWN全幢酒店，市傳近期以約HK$2億由銀主售出；2020年落成，總建築面積約30,020平方呎、45間客房，平均每房約HK$444萬、呎價約HK$6,662。今年中曾放售，指引價HK$3.6億，市傳成交較之低約HK$1.6億或約44.4%。香港01稱原業主於2013年4月斥資HK$1.4億購入前身兩幢舊樓後重建。買家名稱未披露，未見交易方或代理公告，亦未見土地註冊處紀錄。鄰近港大、具備改裝學生宿舍潛力屬市場人士意見，未見買家或賣方確認改建用途。屬傳聞／媒體市傳，不可當已公布成交，入待核實線索。",
+      "source": "香港01／信報 2026-12-03",
+      "url": "https://www.hk01.com/%E5%9C%B0%E7%94%A2%E6%A8%93%E5%B8%82/60417647/%E4%B8%8A%E7%92%B0moetown%E9%85%92%E5%BA%97%E5%82%B3%E9%8A%80%E4%B8%BB2%E5%84%84%E6%B2%BD-%E5%89%B2%E5%83%B9%E7%B4%8445-%E5%B9%B3%E5%9D%87%E6%AF%8F%E9%96%93%E6%88%BF444%E8%90%AC",
+      "url2": "https://www.hkej.com/dailynews/property/article/4581957/%E4%B8%8A%E7%92%B0%E9%8A%80%E4%B8%BB%E9%85%92%E5%BA%97%E5%85%A8%E5%B9%A2%E5%82%B3%E4%BA%8C%E5%84%84%E6%88%90%E4%BA%A4",
+      "url2_label": "信報 2026-12-03",
+      "source_date": "2026-12-03",
+      "source_date_label": "香港01、信報 2026-12-03",
+      "bucket": "其他",
+      "single_source": false,
+      "auto": false
+    },
+    {
+      "date": "2026-12-03",
+      "date_label": "2026年12月3日",
+      "title": "業界擬籌組學生住宿行業聯會 預計2027年初成立並制訂自律守則",
+      "summary": "星島頭條（2026-12-03）報道，教育界立法會議員鄧飛透露，業界有意籌組學生住宿行業聯會並制訂自律指引，預計2027年初成立。香港青年及學生公寓協會創始人王葉舟支持成立聯會，認為本港需要更完整的學生住宿營運指引，並建議參考香港直接資助學校議會《學生住宿設施營運實務守則》。他建議指引涵蓋牌照及物業合規、消防與住宿安全、舍監人員配置、學生入住及日常管理、監護責任與法律協議，以及投訴和監察機制；並建議建立家長、法定監護人與營運商三方協議。屬業界籌組動態，非物業買賣。",
+      "source": "星島頭條 2026-12-03",
+      "url": "https://www.stheadline.com/daily-hongkong/3643724/%E6%A5%AD%E7%95%8C%E6%93%AC%E7%B1%8C%E7%B5%84%E5%AD%B8%E7%94%9F%E4%BD%8F%E5%AE%BF%E8%A1%8C%E6%A5%AD%E8%81%AF%E6%9C%83-%E5%88%B6%E8%A8%82%E8%87%AA%E5%BE%8B%E5%AE%88%E5%89%87",
+      "source_date": "2026-12-03",
+      "source_date_label": "星島頭條 2026-12-03",
+      "bucket": "政策",
+      "single_source": true,
+      "auto": false
     },
     {
       "date": "2026-11-26",
@@ -96,6 +163,5 @@
         "deal-202609-ibis"
       ]
     }
-  ],
-  "built_at": "2026-11-30T09:01:55+08:00"
+  ]
 }
