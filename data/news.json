@@ -1,59 +1,68 @@
 {
-  "updated": "2026-12-18T01:55:36+08:00",
+  "updated": "2026-12-18T09:04:12+08:00",
   "built_at": "2026-12-07T09:05:56+08:00",
   "items": [
     {
+      "id": "news-20261217-colliers-education-property",
       "date": "2026-12-17",
       "date_label": "2026年12月17日",
-      "title": "高力：香港學生宿舍物業今年錄14宗交易 涉約91.93億港元",
-      "summary": "自動收錄標題，開連結核對原文。成交金額未核實前不會寫入成交表。",
-      "source": "觀點網",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9CYWt3MmIzQ1d3TGFSazEzRTZwYkcyV1MyTXMwNUJmejR1QWw3TXZaLVNIczFkVE9BeU8yQ0lXOC1YQ3JKeTUtMkpRRFNaR3p4Q01fUnQ2NE9CTlkyWUR4d3c0RW8?oc=5",
+      "title": "高力：截至12月14日教育相關物業交易19宗涉約156.33億 其中學生宿舍相關14宗約91.93億（市場評論）",
+      "summary": "觀點網（2026-12-17）及經濟通（2026-12-17）轉述高力統計：截至2026年12月14日，香港市場共錄得19宗教育相關物業交易，涉及總金額約156.33億港元；其中學生宿舍相關物業14宗、約91.93億港元，佔教育相關物業總成交金額近六成；教育設施及校舍用途5宗、約64.4億港元（經濟通作約64.40億元），佔約41%。高力預計2027年教育相關物業投資活動有所放緩，2027年香港物業投資成交金額維持約500億港元。與星島頭條（2026-12-16，單一來源）「今年已知至少19宗發展學生宿舍收購、涉約156.32億」並列：兩者宗數同為19宗，但星島指19宗均為發展學生宿舍的收購，高力則指19宗為教育相關物業（學生宿舍相關14宗＋教育設施及校舍5宗），金額156.32億與156.33億亦並列，不作平均。屬代理行市場統計及評論，非個別成交，不入成交表。（取代自動收錄的觀點網 RSS 標題項）",
+      "source": "高力（經觀點網／經濟通轉述）2026-12-17",
+      "url": "https://www.guandian.hk/article/20261217/10101660.html",
+      "url2": "https://www.etnet.com.hk/www/tc/news/news-article.php?section=categorized&category=property&newsid=20261217495",
+      "url2_label": "經濟通 2026-12-17",
       "source_date": "2026-12-17",
-      "source_date_label": "觀點網 2026-12-17",
-      "auto": true
+      "source_date_label": "觀點網、經濟通 2026-12-17（轉述高力）",
+      "bucket": "新供應",
+      "tags": [
+        "市場評論",
+        "代理行統計"
+      ],
+      "auto": false,
+      "single_source": false
     },
     {
+      "id": "news-20261217-siic-qianshe",
       "date": "2026-12-17",
       "date_label": "2026年12月17日",
-      "title": "上實集團香港首個學生公寓項目開工 配置147間客房188個牀位",
-      "summary": "自動收錄標題，開連結核對原文。成交金額未核實前不會寫入成交表。",
-      "source": "觀點網",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1HaTR0YjBsRlhCVUI3VHlpci04NklnbllCaG8yRThlN3M3U3VjNTJWcGFFdG1McHN3bFVScDNlWTB2dS1SUUtQM3dfNkZwaXlRY2MyWTJmbnFxREliTXlhczdVdEo?oc=5",
+      "title": "上實集團香港首個學生公寓「阡舍」開工：油麻地偉晴街偉晴軒酒店改裝 147間客房、188個牀位 預計明年下半年營運（營運租約項目；單一來源）",
+      "summary": "觀點網（2026-12-17，單一來源）引上實集團消息稱，上實集團香港首個學生公寓項目「阡舍」近日開工，由上實城開依托上海實業投資有限公司旗下偉晴軒酒店存量物業改造，位於油麻地佐敦道偉晴街39–47號，樓高21層，配置147間客房、188個牀位，以單牀房為主、雙牀房為補充，預計明年下半年投入營運。報道引述上實城開2026年5月21日公告：間接全資附屬公司阡集香港與業主訂立營運租約，按「城中學舍計劃」營運學生宿舍；物業總建築面積約4,045平方米、114個房間；初始租期28個月，起始日至2027年8月31日免租，其後至2027年12月31日租金400萬港元，截至2028年及2029年12月31日止年度每年1,600萬港元，初始租期內應付最高租金總額3,600萬港元。改裝後147間／188牀與公告所載114個房間並列，口徑或統計時點不同。屬營運租約及改裝項目進度，非物業買賣，不入成交表。（取代自動收錄的觀點網 RSS 標題項）",
+      "source": "觀點網（引上實集團消息）2026-12-17",
+      "url": "https://www.guandian.hk/article/20261217/10101216.html",
       "source_date": "2026-12-17",
       "source_date_label": "觀點網 2026-12-17",
-      "auto": true
-    },
-    {
-      "date": "2026-12-10",
-      "date_label": "2026年12月10日",
-      "title": "香港學生公寓再升溫：傳美資PE 20億港元洽購沙田萬怡酒店",
-      "summary": "自動收錄標題，開連結核對原文。成交金額未核實前不會寫入成交表。",
-      "source": "觀點網",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0tRUQ0WmNmR05qU042RjZtYkpNbzl2cUtaaVJVQmhmTnlLWE1DdjAwSHYtajU2Z2QzWEZKUWdWTGljdktrQ3lGYm5DZWdOU25seTV3NEMtVU9DeTBRY3ZxeFVn?oc=5",
-      "source_date": "2026-12-10",
-      "source_date_label": "觀點網 2026-12-10",
-      "auto": true
+      "bucket": "其他",
+      "tags": [
+        "新供應項目",
+        "營運租約",
+        "單一來源"
+      ],
+      "auto": false,
+      "single_source": true
     },
     {
       "id": "news-20261217-courtyard-shatin-mingpao",
       "date": "2026-12-17",
       "date_label": "2026年12月17日",
-      "title": "沙田萬怡酒店洽購跟進：明報稱宏安地產伙 TPG 以近25億洽購至尾聲（洽購非成交；單一來源）",
-      "summary": "明報（2026-12-17，單一來源）引消息稱，南豐集團持有的沙田萬怡酒店（石門安平街1號），由美資基金 TPG 伙宏安地產合組財團以近25億元洽購，已洽購至尾聲，雙方正做盡職審查，有望短期內易手及公布細節；並稱洽購方擬將酒店作學生宿舍。洽購價與較早報道並列：星島頭條／香港經濟日報（2026-12-09）約20億／近20億，Mingtiandi（2026-12-10）約HK$20億，明報（2026-12-17）近25億，不作平均。屬洽購跟進，未見成交、交易方公告或土地註冊紀錄，不入成交表。",
-      "source": "明報 2026-12-17",
+      "title": "沙田萬怡酒店洽購跟進：明報稱宏安地產伙 TPG 以近25億洽購至尾聲（洽購非成交）",
+      "summary": "明報（2026-12-17）引消息稱，南豐集團持有的沙田萬怡酒店（石門安平街1號），由美資基金 TPG 伙宏安地產合組財團以近25億元洽購，已洽購至尾聲，雙方正做盡職審查，有望短期內易手及公布細節；並稱洽購方擬將酒店作學生宿舍。同日香港01（2026-12-17）及觀點網（2026-12-17）亦引市場消息稱 TPG 夥宏安地產以近25億元洽購、正做盡職審查，預計有機會短期內易手。洽購價與較早報道並列：星島頭條／香港經濟日報（2026-12-09）約20億／近20億，Mingtiandi（2026-12-10）約HK$20億，明報／香港01／觀點網（2026-12-17）近25億，不作平均。每房作價並列：香港01（2026-12-17）仍寫平均每房約382萬元（與較早約20億口徑相同）；觀點網（2026-12-17）稱以洽購價約25億元計平均每房約477.1萬元。總樓面並列：約35萬平方呎（星島頭條 2026-12-09）／約36萬平方呎（觀點網 2026-12-17）。截至2026-12-18上午，未見成交、交易方公告或土地註冊紀錄，仍屬洽購，不入成交表。",
+      "source": "明報 2026-12-17；香港01、觀點網 2026-12-17",
       "url": "https://news.mingpao.com/pns/%e7%b6%93%e6%bf%9f/article/20261217/s00004/1797440459233/%e5%ae%8f%e5%ae%89%e7%ad%89%e8%bf%9125%e5%84%84%e6%b4%bd%e8%b3%bc%e6%b2%99%e7%94%b0%e8%90%ac%e6%80%a1%e9%85%92%e5%ba%97%e8%87%b3%e5%b0%be%e8%81%b2",
       "source_date": "2026-12-17",
-      "source_date_label": "明報 2026-12-17",
+      "source_date_label": "明報、香港01、觀點網 2026-12-17",
       "bucket": "其他",
       "tags": [
         "洽購",
         "未成交",
-        "待核實",
-        "單一來源"
+        "待核實"
       ],
       "auto": false,
-      "single_source": true
+      "single_source": false,
+      "url2": "https://www.hk01.com/%E5%9C%B0%E7%94%A2%E6%A8%93%E5%B8%82/60422882/%E6%B2%99%E7%94%B0%E8%90%AC%E6%80%A1%E9%85%92%E5%BA%97%E7%8D%B225%E5%84%84%E6%B4%BD%E8%B3%BC-%E5%82%B3%E7%BE%8E%E8%B3%87%E5%9F%BA%E9%87%91%E5%A4%A5%E5%AE%8F%E5%AE%89%E8%B2%B7%E5%85%A5%E6%94%B9%E8%A3%9D%E5%AD%B8%E7%94%9F%E5%AE%BF%E8%88%8D",
+      "url2_label": "香港01 2026-12-17",
+      "url3": "https://www.guandian.hk/article/20261217/10101415.html",
+      "url3_label": "觀點網 2026-12-17"
     },
     {
       "id": "news-20261216-singtao-local-overseas-pbsa",
@@ -95,17 +104,6 @@
       ],
       "auto": false,
       "single_source": false
-    },
-    {
-      "date": "2026-12-03",
-      "date_label": "2026年12月3日",
-      "title": "業界擬籌組學生住宿行業聯會 制訂自律守則",
-      "summary": "自動收錄標題，開連結核對原文。成交金額未核實前不會寫入成交表。",
-      "source": "星島頭條",
-      "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQOHNQYlFfTGpZajNJTGpnY1poQnQyMllpeEdWZjdpUlJ6TnpaTC0yNDduSHloejlGeFMyMDlVc3FYSVpGQlJUYjhQQWNJU2xscTlNVXJrZ2ttSkhVbFR5M3N5UHN5N0VTU1c5VndyS2RsTnh1YmFDdzBYMjBYZDlWUHZ3Sl9pNUZYczR2WE93WU5KQ1V2eWliVGRpQU9MazlYWnJWYVhNN2VCLVRoTVdRNGFyWUh3djJ1S25FTUhmaDluTUpDejlTMjFGdm5ya09GN1Q3SC1aUVc4eW1ycWdiRERPS2RTbW9PZ2MxVmFwVng1eDhyakVRZF9OSWo4bHp0emFvYTlRQlUxc3JYMEtpV1VzWUFVYzJvQmprQVRSRnZKU05laHhTc3FQdFhlTWZ1TEFGTlljYlpHLVROY2NkT2J6aXE?oc=5",
-      "source_date": "2026-12-03",
-      "source_date_label": "星島頭條 2026-12-03",
-      "auto": true
     },
     {
       "id": "news-20261209-courtyard-shatin",
