@@ -1,7 +1,40 @@
 {
-  "updated": "2026-12-18T09:04:12+08:00",
+  "updated": "2026-12-18T13:24:31+08:00",
   "built_at": "2026-12-07T09:05:56+08:00",
   "items": [
+    {
+      "date": "2026-12-17",
+      "date_label": "2026年12月17日",
+      "title": "高力：香港學生宿舍物業今年錄14宗交易 涉約91.93億港元",
+      "summary": "自動收錄標題，開連結核對原文。成交金額未核實前不會寫入成交表。",
+      "source": "觀點網",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9CYWt3MmIzQ1d3TGFSazEzRTZwYkcyV1MyTXMwNUJmejR1QWw3TXZaLVNIczFkVE9BeU8yQ0lXOC1YQ3JKeTUtMkpRRFNaR3p4Q01fUnQ2NE9CTlkyWUR4d3c0RW8?oc=5",
+      "source_date": "2026-12-17",
+      "source_date_label": "觀點網 2026-12-17",
+      "auto": true
+    },
+    {
+      "date": "2026-12-17",
+      "date_label": "2026年12月17日",
+      "title": "上實集團香港首個學生公寓項目開工 配置147間客房188個牀位",
+      "summary": "自動收錄標題，開連結核對原文。成交金額未核實前不會寫入成交表。",
+      "source": "觀點網",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1HaTR0YjBsRlhCVUI3VHlpci04NklnbllCaG8yRThlN3M3U3VjNTJWcGFFdG1McHN3bFVScDNlWTB2dS1SUUtQM3dfNkZwaXlRY2MyWTJmbnFxREliTXlhczdVdEo?oc=5",
+      "source_date": "2026-12-17",
+      "source_date_label": "觀點網 2026-12-17",
+      "auto": true
+    },
+    {
+      "date": "2026-12-10",
+      "date_label": "2026年12月10日",
+      "title": "香港學生公寓再升溫：傳美資PE 20億港元洽購沙田萬怡酒店",
+      "summary": "自動收錄標題，開連結核對原文。成交金額未核實前不會寫入成交表。",
+      "source": "觀點網",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0tRUQ0WmNmR05qU042RjZtYkpNbzl2cUtaaVJVQmhmTnlLWE1DdjAwSHYtajU2Z2QzWEZKUWdWTGljdktrQ3lGYm5DZWdOU25seTV3NEMtVU9DeTBRY3ZxeFVn?oc=5",
+      "source_date": "2026-12-10",
+      "source_date_label": "觀點網 2026-12-10",
+      "auto": true
+    },
     {
       "id": "news-20261217-colliers-education-property",
       "date": "2026-12-17",
