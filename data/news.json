@@ -1,17 +1,43 @@
 {
-  "updated": "2026-12-21T01:20:32+08:00",
+  "updated": "2026-12-21T08:59:04+08:00",
   "built_at": "2026-12-07T09:05:56+08:00",
   "items": [
     {
-      "date": "2026-12-09",
-      "date_label": "2026年12月9日",
-      "title": "沙田萬怡酒店傳基金20億洽購 或改裝為學生宿舍",
-      "summary": "自動收錄標題，開連結核對原文。成交金額未核實前不會寫入成交表。",
-      "source": "香港01",
-      "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxQZjJ1M0VTc2phTkRtQkVRM0JqeUhrdUNvMDd6b3JLUHN0cGQzWVdSYkhTLTFZUUsydTU4R3pzQzl4TmJoTXhTNHR5V2JnYWFlbnU1Mk9saWRYM1ZPSmtuX2Yzd05fdEFlRDlQYmFjVUZfajhrdExWcUx4WmFWMHE5NGI3cGhCNnVSN0c5ejc2UTJZYUZMMmRRUUhmY2ZuQXZtejVIc20xeksxWnJlNzBhcW9wQ0dEUzY2U2ZCTURHTmZBalJma2V2SmpIYWg4TllKekNiSW1FeEpMTUhrcWRyZGVmYzBIRXEyNWhOQmRXTGJaUS0wV0xiMGRuZF9PcVV1c201S0ZXMWNOekdVNGZNT2xDZ09wN05aLW5CdHdsQy13YjFVSnJnSlMzSGV4Q2dMcVFGMmFINnpGUkQ5eG5Qdm1Ed0hvTkNtQUh3cTZTNksxWlhBODA5eXBZbWM0Wjh0QkRNUzZ5Tm0yQQ?oc=5",
-      "source_date": "2026-12-09",
-      "source_date_label": "香港01 2026-12-09",
-      "auto": true
+      "id": "news-20261218-sttl624-siulekyuen-tender",
+      "date": "2026-12-18",
+      "date_label": "2026年12月18日",
+      "title": "地政總署公布沙田市地段第624號小瀝源學生宿舍用地招標：12月24日開始、2027年1月22日截標（招標非成交）",
+      "summary": "政府新聞公報（2026-12-18）：地政總署公布，將公開招標出售沙田小瀝源源順圍與源康街交界的沙田市地段第624號，指定作學生宿舍發展。招標於2026年12月24日開始，2027年1月22日截標。地盤面積約1,100.2平方米；最低及最高樓面面積分別為6,272平方米及10,451.9平方米。賣地文件將於12月24日上載地政總署網頁，招標詳情同日刊憲。香港01（2026-12-20，單一來源）稱綜合市場估值3.4億至5.6億元、每呎樓面地價約3,000至5,000元，並稱料可提供約600個宿位；屬市場估值及估算，非成交價，亦不入成交表。取代自動收錄的香港商報 RSS 標題項。",
+      "source": "地政總署（政府新聞公報）2026-12-18",
+      "url": "https://www.info.gov.hk/gia/general/202612/18/P2026121800556.htm",
+      "url2": "https://www.hk01.com/%E5%9C%B0%E7%94%A2%E6%A8%93%E5%B8%82/60423519/%E9%A6%96%E5%B9%85%E5%AD%B8%E7%94%9F%E5%AE%BF%E8%88%8D%E7%94%A8%E5%9C%B0%E7%99%BB%E5%A0%B4-%E6%B2%99%E7%94%B0%E5%B0%8F%E7%80%9D%E6%BA%90%E5%9C%B0%E7%9A%AE%E5%91%A8%E5%9B%9B%E6%8B%9B%E6%A8%99-%E4%BC%B0%E5%80%BC3-4%E5%84%84%E8%B5%B7",
+      "url2_label": "香港01 2026-12-20",
+      "source_date": "2026-12-18",
+      "source_date_label": "政府新聞公報 2026-12-18；香港01 2026-12-20",
+      "bucket": "新供應",
+      "tags": [
+        "政府招標",
+        "宿舍用地"
+      ],
+      "auto": false,
+      "single_source": false
+    },
+    {
+      "id": "news-20261220-realvantage-sea-capital",
+      "date": "2026-12-20",
+      "date_label": "2026年12月20日",
+      "title": "南華早報引 RealVantage：東南亞資金過去一年來港物色學生宿舍、酒店及大型寫字樓（市場評論；單一來源）",
+      "summary": "南華早報（2026-12-20，單一來源）引 RealVantage 香港行政總裁 Ivan Ho：過去一年見到來自新加坡、馬來西亞等東南亞的資金來港物色學生宿舍、酒店以至大型寫字樓，前提是定價合適、回報合理；並提到投資者關注商業寫字樓或酒店改裝為學生住宿的機會。屬市場評論，未披露具體成交，不入成交表。",
+      "source": "南華早報（轉述 RealVantage）2026-12-20",
+      "url": "https://www.scmp.com/business/money/article/3378673/southeast-asian-investors-looking-cash-hong-kong-property-realvantage",
+      "source_date": "2026-12-20",
+      "source_date_label": "南華早報 2026-12-20",
+      "bucket": "其他",
+      "tags": [
+        "市場評論"
+      ],
+      "auto": false,
+      "single_source": true
     },
     {
       "date": "2026-12-10",
@@ -22,50 +48,6 @@
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qblhKTFd0SERBcjlhdUQzVGI2VVF5ak53Qndzb2JRS1N3b1QyYzd0bC01TVpwbTRRNHVJN3hkNHJGaElGY2NQbEtlNktJT25kODZpajRVNWtEOHc?oc=5",
       "source_date": "2026-12-10",
       "source_date_label": "信報網站 2026-12-10",
-      "auto": true
-    },
-    {
-      "date": "2026-12-18",
-      "date_label": "2026年12月18日",
-      "title": "沙田小瀝源學生宿舍用地招標",
-      "summary": "自動收錄標題，開連結核對原文。成交金額未核實前不會寫入成交表。",
-      "source": "香港商报",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5VTjhBR0FxM0paTlMwVW1xY3N6dDM2WnExSnZfNlBEdmJ1UW5nZkdEdzZIbktXMGxNWm5BaUliN0VHSHMxNE5CYzVFRUxZeXZNcnlLNGJUVVpRVFdHT3JoRXFyT3BVSlBDcXZqSEdOSGJjZGFhV1E?oc=5",
-      "source_date": "2026-12-18",
-      "source_date_label": "香港商报 2026-12-18",
-      "auto": true
-    },
-    {
-      "date": "2026-12-17",
-      "date_label": "2026年12月17日",
-      "title": "高力：香港學生宿舍物業今年錄14宗交易 涉約91.93億港元",
-      "summary": "自動收錄標題，開連結核對原文。成交金額未核實前不會寫入成交表。",
-      "source": "觀點網",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9CYWt3MmIzQ1d3TGFSazEzRTZwYkcyV1MyTXMwNUJmejR1QWw3TXZaLVNIczFkVE9BeU8yQ0lXOC1YQ3JKeTUtMkpRRFNaR3p4Q01fUnQ2NE9CTlkyWUR4d3c0RW8?oc=5",
-      "source_date": "2026-12-17",
-      "source_date_label": "觀點網 2026-12-17",
-      "auto": true
-    },
-    {
-      "date": "2026-12-17",
-      "date_label": "2026年12月17日",
-      "title": "上實集團香港首個學生公寓項目開工 配置147間客房188個牀位",
-      "summary": "自動收錄標題，開連結核對原文。成交金額未核實前不會寫入成交表。",
-      "source": "觀點網",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1HaTR0YjBsRlhCVUI3VHlpci04NklnbllCaG8yRThlN3M3U3VjNTJWcGFFdG1McHN3bFVScDNlWTB2dS1SUUtQM3dfNkZwaXlRY2MyWTJmbnFxREliTXlhczdVdEo?oc=5",
-      "source_date": "2026-12-17",
-      "source_date_label": "觀點網 2026-12-17",
-      "auto": true
-    },
-    {
-      "date": "2026-12-10",
-      "date_label": "2026年12月10日",
-      "title": "香港學生公寓再升溫：傳美資PE 20億港元洽購沙田萬怡酒店",
-      "summary": "自動收錄標題，開連結核對原文。成交金額未核實前不會寫入成交表。",
-      "source": "觀點網",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0tRUQ0WmNmR05qU042RjZtYkpNbzl2cUtaaVJVQmhmTnlLWE1DdjAwSHYtajU2Z2QzWEZKUWdWTGljdktrQ3lGYm5DZWdOU25seTV3NEMtVU9DeTBRY3ZxeFVn?oc=5",
-      "source_date": "2026-12-10",
-      "source_date_label": "觀點網 2026-12-10",
       "auto": true
     },
     {
