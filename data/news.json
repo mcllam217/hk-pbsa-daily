@@ -1,39 +1,47 @@
 {
-  "updated": "2026-12-21T13:41:59+08:00",
+  "updated": "2026-12-22T08:57:16+08:00",
   "built_at": "2026-12-07T09:05:56+08:00",
   "items": [
     {
-      "date": "2026-12-17",
-      "date_label": "2026年12月17日",
-      "title": "高力：香港學生宿舍物業今年錄14宗交易 涉約91.93億港元",
-      "summary": "自動收錄標題，開連結核對原文。成交金額未核實前不會寫入成交表。",
-      "source": "觀點網",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9CYWt3MmIzQ1d3TGFSazEzRTZwYkcyV1MyTXMwNUJmejR1QWw3TXZaLVNIczFkVE9BeU8yQ0lXOC1YQ3JKeTUtMkpRRFNaR3p4Q01fUnQ2NE9CTlkyWUR4d3c0RW8?oc=5",
-      "source_date": "2026-12-17",
-      "source_date_label": "觀點網 2026-12-17",
-      "auto": true
+      "id": "news-20261221-midland-56-conversions",
+      "date": "2026-12-21",
+      "date_label": "2026年12月21日",
+      "title": "美聯：今年至今有機會或已公布改建學生宿舍的物業成交56宗 較去年51宗升近一成；料2029/30學年仍欠約53,450個宿位（市場評論）",
+      "summary": "美聯集團暨美聯工商舖行政總裁馬泰陽撰文／評論。大紀元（2026-12-21）、香港經濟日報（2026-12-21）、香港01（2026-12-22）及信報（2026-12-22，馬泰陽署名評論）轉述或刊載：美聯工商舖統計今年至今「有機會或已公布將改建為學生宿舍」的物業成交56宗，較去年全年51宗升近一成；此口徑與高力（2026-12-17）學生宿舍相關交易14宗約91.93億、星島（2026-12-16）至少19宗約156.32億不同，並列不比較。25/26學年全日制學生約27.41萬人、估計約12.15萬人有宿位需求，院校宿位約4.61萬個，缺口約7.54萬個，約2.6名學生爭一個宿位。預計2029/30學年院校層面缺口約7.64萬個；計及私營學生宿舍、城中學舍尚餘約10,750個宿位及三幅宿舍用地約4,500個宿位後，非院校宿位約22,850個，仍欠約53,450個。2026/27學年私營學生宿舍至少33個項目約7,600個宿位。土地註冊處數據（經美聯綜合）：首11個月逾億元工商舖註冊50宗，按年升28.2%。屬代理行市場評論及估算，非成交，不入成交表。",
+      "source": "美聯工商舖（經大紀元／香港經濟日報轉述；香港01、信報刊載）2026-12-21／22",
+      "url": "https://hk.epochtimes.com/news/2026-12-21/76217056",
+      "url2": "https://www.hk01.com/%E5%9C%B0%E7%94%A2%E6%A8%93%E5%B8%82/60424167/2026%E5%B9%B456%E5%AE%97%E6%94%B9%E5%BB%BA%E5%AD%B8%E7%94%9F%E5%AE%BF%E8%88%8D%E6%88%90%E4%BA%A4-%E5%AE%BF%E4%BD%8D%E7%BC%BA%E5%8F%A3%E9%80%BE7-5%E8%90%AC-3%E4%BA%BA%E7%88%AD%E4%B8%80%E5%80%8B%E5%AE%BF%E4%BD%8D",
+      "url2_label": "香港01 2026-12-22",
+      "url3": "https://www.hkej.com/property/article/id/4597193",
+      "url3_label": "信報（馬泰陽評論）2026-12-22",
+      "source_date": "2026-12-21",
+      "source_date_label": "大紀元、香港經濟日報 2026-12-21；香港01、信報 2026-12-22（轉述／刊載美聯）",
+      "bucket": "新供應",
+      "tags": [
+        "市場評論",
+        "供求",
+        "宿位缺口"
+      ],
+      "auto": false,
+      "single_source": false
     },
     {
-      "date": "2026-12-17",
-      "date_label": "2026年12月17日",
-      "title": "上實集團香港首個學生公寓項目開工 配置147間客房188個牀位",
-      "summary": "自動收錄標題，開連結核對原文。成交金額未核實前不會寫入成交表。",
-      "source": "觀點網",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1HaTR0YjBsRlhCVUI3VHlpci04NklnbllCaG8yRThlN3M3U3VjNTJWcGFFdG1McHN3bFVScDNlWTB2dS1SUUtQM3dfNkZwaXlRY2MyWTJmbnFxREliTXlhczdVdEo?oc=5",
-      "source_date": "2026-12-17",
-      "source_date_label": "觀點網 2026-12-17",
-      "auto": true
-    },
-    {
-      "date": "2026-12-10",
-      "date_label": "2026年12月10日",
-      "title": "香港學生公寓再升溫：傳美資PE 20億港元洽購沙田萬怡酒店",
-      "summary": "自動收錄標題，開連結核對原文。成交金額未核實前不會寫入成交表。",
-      "source": "觀點網",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0tRUQ0WmNmR05qU042RjZtYkpNbzl2cUtaaVJVQmhmTnlLWE1DdjAwSHYtajU2Z2QzWEZKUWdWTGljdktrQ3lGYm5DZWdOU25seTV3NEMtVU9DeTBRY3ZxeFVn?oc=5",
-      "source_date": "2026-12-10",
-      "source_date_label": "觀點網 2026-12-10",
-      "auto": true
+      "id": "news-20261221-shih-policy-stability",
+      "date": "2026-12-21",
+      "date_label": "2026年12月21日",
+      "title": "中原施永青：資金流入學生宿舍但作價已搶高 籲學生宿舍政策勿常改（市場評論；單一來源）",
+      "summary": "信報（2026-12-21，單一來源；網上僅見節錄）引中原集團創辦人施永青：中原投資近年進攻學生宿舍市場，現時很多資金流入，但項目作價已經搶高，利潤空間不及之前；對學生而言選擇增加及租金升幅放緩是好事。物色投資對象較以往難，容易分間的小型酒店已買少見少，寫字樓改裝成本高很多；政策方面「不要改來改去」，否則容易造成不公平。屬市場評論，未披露具體成交，不入成交表。",
+      "source": "信報 2026-12-21",
+      "url": "https://www.hkej.com/dailynews/finnews/article/4596770/%E7%B1%B2%E5%AD%B8%E7%94%9F%E5%AE%BF%E8%88%8D%E6%94%BF%E7%AD%96%E5%8B%BF%E5%B8%B8%E6%94%B9",
+      "source_date": "2026-12-21",
+      "source_date_label": "信報 2026-12-21",
+      "bucket": "其他",
+      "tags": [
+        "市場評論",
+        "政策"
+      ],
+      "auto": false,
+      "single_source": true
     },
     {
       "id": "news-20261218-sttl624-siulekyuen-tender",
