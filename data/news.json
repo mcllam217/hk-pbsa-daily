@@ -1,50 +1,26 @@
 {
-  "updated": "2026-12-23T03:20:13+08:00",
+  "updated": "2026-12-23T08:59:18+08:00",
   "built_at": "2026-12-07T09:05:56+08:00",
   "items": [
     {
-      "date": "2026-12-17",
-      "date_label": "2026年12月17日",
-      "title": "高力：香港學生宿舍物業今年錄14宗交易 涉約91.93億港元",
-      "summary": "自動收錄標題，開連結核對原文。成交金額未核實前不會寫入成交表。",
-      "source": "觀點網",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9CYWt3MmIzQ1d3TGFSazEzRTZwYkcyV1MyTXMwNUJmejR1QWw3TXZaLVNIczFkVE9BeU8yQ0lXOC1YQ3JKeTUtMkpRRFNaR3p4Q01fUnQ2NE9CTlkyWUR4d3c0RW8?oc=5",
-      "source_date": "2026-12-17",
-      "source_date_label": "觀點網 2026-12-17",
-      "auto": true
-    },
-    {
+      "id": "news-20261222-colliers-2027-outlook",
       "date": "2026-12-22",
       "date_label": "2026年12月22日",
-      "title": "宿位缺口持續 香港今年56宗改建學生宿舍成交",
-      "summary": "自動收錄標題，開連結核對原文。成交金額未核實前不會寫入成交表。",
-      "source": "www.hkcna.hk",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5SNG5HdzA2S01mYW5HSVdLRXR5U0psMEpybTQ4aURNQUViaHFBRjdGR3FUSDZzR1A1a012Zy1FYnd0NVpnb1BmLWpzWUhMcDI4RGhXcElLWng1RndQNVRfb1AtckpJeXk2ZFBCbVd5WQ?oc=5",
+      "title": "高力：2027年教育物業投資趨審慎 2027/28學年學生宿位缺口至少10.7萬個（市場評論；單一來源）",
+      "summary": "點新聞（2026-12-22，單一來源）轉述高力：截至2026年12月18日，本港共錄得19宗教育相關物業交易，涉及約156.33億港元，其中學生宿舍相關物業佔比接近六成；與高力較早（觀點網／經濟通 2026-12-17，截至12月14日）19宗約156.33億、其中學生宿舍相關14宗約91.93億屬同一統計口徑的跟進，宗數及金額未變。高力香港資本市場及投資服務主管翟聰表示，部分大型教育機構及投資者的收購需求已提前釋放，具改裝潛力、定價合理的優質物業逐步減少，2027年教育相關物業投資活動預計放緩；2027年整體物業投資成交額料維持約500億港元。供需方面，高力估算2027/28學年學生住宿需求約17.2萬個宿位，大學及私人學生宿舍總供應約6.5萬個，缺口至少10.7萬個。城中學舍方面，點新聞引高力資料稱截至2026年12月已有52宗合資格申請、涉及約12,760個宿位；此與政府新聞公報／立法會書面答覆（2026-10-28）52宗申請、其中45宗合資格約11,450個宿位並列，不作平均。高力稱學生宿舍租金回報率一般約4%至5%，屬市場評論，非成交租金；酒店改裝成本一般低於每平方呎1,500港元，商廈約每平方呎1,500至2,000港元。屬代理行市場評論，非個別成交，不入成交表。（取代自動收錄的點新聞 RSS 標題項）",
+      "source": "點新聞（轉述高力）2026-12-22",
+      "url": "https://www.dotdotnews.com/a/202612/22/AP6b29f8b9e4b076e7d5738c01.html",
       "source_date": "2026-12-22",
-      "source_date_label": "www.hkcna.hk 2026-12-22",
-      "auto": true
-    },
-    {
-      "date": "2026-12-22",
-      "date_label": "2026年12月22日",
-      "title": "高力：香港2027年教育物業投資趨審慎 學生宿舍缺口逾10萬",
-      "summary": "自動收錄標題，開連結核對原文。成交金額未核實前不會寫入成交表。",
-      "source": "dotdotnews",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1KMmR3VnNvQS10YzEwd0tIWjE2eEJSRmJQVGs1ZnhJQ19nMXFMbGJkckIyVm85cEk1MER5UTdyczRobWFTLTNnQkRTU25lbVBndUc5Vm1zbi1jRGZFSUc4TUFkMlhYdnhoZGRNN2pHTm5sR1FCTXZYWF9B?oc=5",
-      "source_date": "2026-12-22",
-      "source_date_label": "dotdotnews 2026-12-22",
-      "auto": true
-    },
-    {
-      "date": "2026-12-10",
-      "date_label": "2026年12月10日",
-      "title": "香港學生公寓再升溫：傳美資PE 20億港元洽購沙田萬怡酒店",
-      "summary": "自動收錄標題，開連結核對原文。成交金額未核實前不會寫入成交表。",
-      "source": "觀點網",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0tRUQ0WmNmR05qU042RjZtYkpNbzl2cUtaaVJVQmhmTnlLWE1DdjAwSHYtajU2Z2QzWEZKUWdWTGljdktrQ3lGYm5DZWdOU25seTV3NEMtVU9DeTBRY3ZxeFVn?oc=5",
-      "source_date": "2026-12-10",
-      "source_date_label": "觀點網 2026-12-10",
-      "auto": true
+      "source_date_label": "點新聞 2026-12-22（轉述高力）",
+      "bucket": "新供應",
+      "tags": [
+        "市場評論",
+        "供求",
+        "宿位缺口",
+        "單一來源"
+      ],
+      "auto": false,
+      "single_source": true
     },
     {
       "id": "news-20261221-midland-56-conversions",
@@ -123,17 +99,6 @@
       ],
       "auto": false,
       "single_source": true
-    },
-    {
-      "date": "2026-12-10",
-      "date_label": "2026年12月10日",
-      "title": "信報視頻- 專題 - 踢爆豪宅違建學生宿舍團伙借屍還魂再搭雞棚！ - 信報網站hkej.com",
-      "summary": "自動收錄標題，開連結核對原文。成交金額未核實前不會寫入成交表。",
-      "source": "信報網站",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qblhKTFd0SERBcjlhdUQzVGI2VVF5ak53Qndzb2JRS1N3b1QyYzd0bC01TVpwbTRRNHVJN3hkNHJGaElGY2NQbEtlNktJT25kODZpajRVNWtEOHc?oc=5",
-      "source_date": "2026-12-10",
-      "source_date_label": "信報網站 2026-12-10",
-      "auto": true
     },
     {
       "id": "news-20261217-colliers-education-property",
@@ -385,59 +350,6 @@
       "url": "https://hk.finance.yahoo.com/news/%E7%81%A3%E4%BB%94%E9%A7%B1%E5%85%8B%E9%81%93382%E8%99%9F%E5%85%A8%E5%B9%A2%E7%89%A9%E6%A5%AD%E6%94%BE%E5%94%AE-%E6%97%A9%E5%89%8D%E5%B7%B2%E7%8D%B2-%E5%9F%8E%E4%B8%AD%E5%AD%B8%E8%88%8D%E8%A8%88%E5%8A%83-%E7%9B%B8%E9%97%9C%E6%89%B9%E5%87%86-103613908.html",
       "url2": "https://www.am730.com.hk/%E5%9C%B0%E7%94%A2/1065747/%E9%AB%98%E5%8A%9B%E7%8D%A8%E5%AE%B6%E4%BB%A3%E7%90%86%E5%87%BA%E5%94%AE%E9%A7%B1%E5%85%8B%E9%81%93382%E8%99%9F%E5%85%A8%E5%B9%A2%E7%89%A9%E6%A5%AD-%E7%B8%BD%E5%BB%BA%E7%AF%89%E9%9D%A2%E7%A9%8D%E7%B4%8465-015%E5%91%8E",
       "url2_label": "am730 2026-11-25"
-    },
-    {
-      "date": "2026-11-16",
-      "date_label": "2026年11月16日",
-      "title": "紅磡盛庭LIVING（寶其利街179–181號）全幢放售 意向價1.9億（屬叫價非成交）",
-      "summary": "第一太平戴維斯獲委獨家代理出售紅磡寶其利街179至181號盛庭LIVING全幢；意向價HK$1.9億（第一太平戴維斯投資部資深董事胡子申，新聞稿 2026-11-17；較早見文匯報／大紀元 2026-11-16）。物業總批則面積約13,939平方呎，提供54間酒店客房，房間實用面積約108至215平方呎，現狀連現有租約及牌照出售；地下設酒店大堂及一個商舖，一樓為後勤及配套空間，客房分布於其餘樓層。物業現由著名學生宿舍營運商承租（營運商名稱未披露）。步行約3分鐘至何文田站、約7分鐘至香港理工大學、約15分鐘至香港都會大學。屬放售叫價，非已成交；不可當作成交價。",
-      "source": "文匯報 2026-11-16／第一太平戴維斯新聞稿 2026-11-17",
-      "url": "https://www.wenweipo.com/a/202611/16/AP6afb0d52e4b028ec01943221.html",
-      "url2": "https://www.savills.com.hk/insight-and-opinion/savills-news/239852/savills-appointed-as-sole-agent-for-the-sale-of-the-entire-living-building-on-bulkeley-street--hung-hom",
-      "url2_label": "第一太平戴維斯新聞稿 2026-11-17"
-    },
-    {
-      "date": "2026-11-02",
-      "date_label": "2026年11月2日",
-      "title": "大角咀盛庭LIVING．奧運（利得街36–38號）全幢放售 意向價約1.6億（屬叫價非成交）",
-      "summary": "第一太平戴維斯獲委代理出售大角咀利得街36至38號盛庭LIVING．奧運全幢；意向價約HK$1.6億。物業總批則面積約11,021平方呎，樓高8層，現狀連租約及賓館牌出售；地下西餐廳承租，1–7樓由學生公寓營運商iRent以酒店式管理營運，合共42間客房，長租房間據稱已全數租出，另預留少部分短租／日租。業主提供3年租金保證，按意向價計回報約4.2厘（東方日報 2026-11-03 另報批則呎價約HK$1.45萬）。屬放售叫價，非已成交；不可當作成交價。距港鐵奧運站約6分鐘步程。",
-      "source": "on.cc東網／第一太平戴維斯（經傳媒）2026-11-02",
-      "url": "https://hk.on.cc/hk/bkn/cnt/finance/20261102/bkn-20261102170815833-1102_00842_001.html",
-      "url2": "https://orientaldaily.on.cc/content/%E7%94%A2%E7%B6%93/odn-20261103-1103_00204_074/%E5%A4%A7%E8%A7%92%E5%92%80%E9%85%92%E5%BA%97%E5%BC%8F%E5%85%AC%E5%AF%93%E6%84%8F%E5%90%911-6%E5%84%84--%E5%91%8E%E5%97%8C1-45%E8%90%AC",
-      "url2_label": "東方日報 2026-11-03"
-    },
-    {
-      "date": "2026-11-02",
-      "date_label": "2026年11月2日",
-      "title": "第一太平戴維斯：年初至10/22教育相關收購約170億、佔大額成交約33%；酒店／服務式住宅15宗擬改宿舍約79億（市場評論）",
-      "summary": "第一太平戴維斯2026年11月投資市場報告：年初至10月22日，單宗逾HK$5,000萬物業成交總額約HK$507億，當中教育相關收購約HK$170億，約佔33%；若不計公寓，非住宅約HK$441.5億。2026年1–10月錄19宗酒店及服務式住宅交易，其中15宗擬改作學生宿舍，涉及成交金額約HK$79億（單一來源；舉例勝捷北角仁和大廈、偉合大角咀One Bedford Place——該等個別成交已入表者仍以成交表為準）。屬代理市場統計／評論，非新成交；擬議用途不代表已完成改建或投入營運。",
-      "source": "第一太平戴維斯投資市場報告（經匯港通訊／大紀元）2026-11-02",
-      "url": "https://hk.finance.yahoo.com/news/%E7%AC%AC-%E5%A4%AA%E5%B9%B3%E6%88%B4%E7%B6%AD%E6%96%AF-%E6%95%99%E8%82%B2%E9%9C%80%E6%B1%82%E9%96%8B%E6%8B%93%E7%89%A9%E6%A5%AD%E6%8A%95%E8%B3%87%E6%96%B0%E6%A9%9F%E9%81%87-063218999.html",
-      "url2": "https://hk.epochtimes.com/news/2026-11-02/15773428",
-      "url2_label": "大紀元 2026-11-02"
-    },
-    {
-      "date": "2026-11-01",
-      "date_label": "2026年11月1日",
-      "title": "灣仔東城大廈（駱克道41號）全幢招標放售 初步方案約341房／662床（屬放售非成交）",
-      "summary": "第一太平戴維斯獲委任獨家代理，招標出售灣仔駱克道41號東城大廈全幢；招標截止2026年12月11日正午。樓高21層、總建築面積約144,395平方呎，現狀連租約出售（地下／一樓零售、1–20樓寫字樓、兩層地庫約48車位）。代理與建築師事務所制訂初步改建方案，擬約341間房間、662個床位——屬初步方案，非已批核宿位、亦非已成交。價格並陳（不作平均）：信報（2026-11-02）引述市值約HK$13億；The Standard／METROHK（2026-11-01）引市場消息指去年曾以指示性售價約HK$14.5億放售。未見城中學舍已批核披露。",
-      "source": "The Standard／第一太平戴維斯聲明（經傳媒）2026-11-01",
-      "url": "https://www.thestandard.com.hk/property/article/347133/East-Town-Building-in-Wan-Chai-launched-for-sale-with-student-housing-conversion-potential",
-      "url2": "https://metrohk.com.hk/%E5%9C%B0%E7%94%A2/%E7%81%A3%E4%BB%94%E6%9D%B1%E5%9F%8E%E5%A4%A7%E5%BB%88%E5%85%A8%E5%B9%A2%E6%94%BE%E5%94%AE-%E5%8F%AF%E6%94%B9%E5%BB%BA%E5%AD%B8%E7%94%9F%E5%AE%BF%E8%88%8D-2a5888",
-      "url2_label": "METROHK 2026-11-01"
-    },
-    {
-      "date": "2026-10-30",
-      "date_label": "2026年10月30日",
-      "title": "上環宜必思（凱德已購）確定12月6日結業改建學生宿舍（成交已入表；營運進度）",
-      "summary": "文匯報（2026-10-30）及 Dimsum Daily（2026-10-31）：宜必思香港中上環酒店（德輔道西28號）將於2026年12月6日結業，12月7日起展開翻新改建為學生宿舍；重開日期未公布。酒店約550房、樓高33層、總面積約22萬平方呎。物業早前由凱德以約HK$23億收購（已入成交表 deal-202609-ibis，JSM 律師行2026-09-18公布「已公布、待土地註冊」）——今次屬結業／改建進度，非新成交；宿位數目未披露。",
-      "source": "文匯報 2026-10-30",
-      "url": "https://www.wenweipo.com/a/202610/30/AP6ae46057e4b0fa89498b1e97.html",
-      "url2": "https://www.dimsumdaily.hk/sheung-wan-ibis-to-shut-on-6th-december-reopening-as-capitaland-student-hostel%EF%BF%BC/",
-      "url2_label": "Dimsum Daily 2026-10-31",
-      "deal_ids": [
-        "deal-202609-ibis"
-      ]
     }
   ]
 }
