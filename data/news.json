@@ -1,7 +1,51 @@
 {
-  "updated": "2026-12-23T08:59:18+08:00",
+  "updated": "2026-12-23T14:01:14+08:00",
   "built_at": "2026-12-07T09:05:56+08:00",
   "items": [
+    {
+      "date": "2026-12-22",
+      "date_label": "2026年12月22日",
+      "title": "宿位缺口持續 香港今年56宗改建學生宿舍成交",
+      "summary": "自動收錄標題，開連結核對原文。成交金額未核實前不會寫入成交表。",
+      "source": "香港商报",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAtVVZDaUVKN3dFb0M0NmlTdkZsZFVIMy1RbFF1UjlXSUVnZDJ4UTZaekFhUDVkUEZlMGpjMm04UHlJY1EyaHBybUZUcE1zOGRiVVpNY09xZ3hlZFFLbGlaNGZyNWFDQ3F1M204UWluckRfYzZrNlZHeE81VQ?oc=5",
+      "source_date": "2026-12-22",
+      "source_date_label": "香港商报 2026-12-22",
+      "auto": true
+    },
+    {
+      "date": "2026-12-22",
+      "date_label": "2026年12月22日",
+      "title": "高力：香港2027年教育物業投資趨審慎 學生宿舍缺口逾10萬",
+      "summary": "自動收錄標題，開連結核對原文。成交金額未核實前不會寫入成交表。",
+      "source": "dotdotnews",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1KMmR3VnNvQS10YzEwd0tIWjE2eEJSRmJQVGs1ZnhJQ19nMXFMbGJkckIyVm85cEk1MER5UTdyczRobWFTLTNnQkRTU25lbVBndUc5Vm1zbi1jRGZFSUc4TUFkMlhYdnhoZGRNN2pHTm5sR1FCTXZYWF9B?oc=5",
+      "source_date": "2026-12-22",
+      "source_date_label": "dotdotnews 2026-12-22",
+      "auto": true
+    },
+    {
+      "date": "2026-12-10",
+      "date_label": "2026年12月10日",
+      "title": "香港學生公寓再升溫：傳美資PE 20億港元洽購沙田萬怡酒店",
+      "summary": "自動收錄標題，開連結核對原文。成交金額未核實前不會寫入成交表。",
+      "source": "觀點網",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0tRUQ0WmNmR05qU042RjZtYkpNbzl2cUtaaVJVQmhmTnlLWE1DdjAwSHYtajU2Z2QzWEZKUWdWTGljdktrQ3lGYm5DZWdOU25seTV3NEMtVU9DeTBRY3ZxeFVn?oc=5",
+      "source_date": "2026-12-10",
+      "source_date_label": "觀點網 2026-12-10",
+      "auto": true
+    },
+    {
+      "date": "2026-12-10",
+      "date_label": "2026年12月10日",
+      "title": "信報視頻- 專題 - 踢爆豪宅違建學生宿舍團伙借屍還魂再搭雞棚！ - 信報網站hkej.com",
+      "summary": "自動收錄標題，開連結核對原文。成交金額未核實前不會寫入成交表。",
+      "source": "信報網站",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qblhKTFd0SERBcjlhdUQzVGI2VVF5ak53Qndzb2JRS1N3b1QyYzd0bC01TVpwbTRRNHVJN3hkNHJGaElGY2NQbEtlNktJT25kODZpajRVNWtEOHc?oc=5",
+      "source_date": "2026-12-10",
+      "source_date_label": "信報網站 2026-12-10",
+      "auto": true
+    },
     {
       "id": "news-20261222-colliers-2027-outlook",
       "date": "2026-12-22",
