@@ -1,7 +1,72 @@
 {
-  "updated": "2026-12-24T02:59:46+08:00",
+  "updated": "2026-12-24T08:58:06+08:00",
   "built_at": "2026-12-07T09:05:56+08:00",
   "items": [
+    {
+      "id": "news-20261223-cr-kwai-chung-announced",
+      "date": "2026-12-23",
+      "date_label": "2026年12月23日",
+      "title": "華潤隆地宣布以4.39億收購葵涌兩項酒店物業改建學生公寓 納入「博譽Brim Youth」（成交表既有項目獲買方公布確認）",
+      "summary": "香港01、星島頭條、The Standard（均2026-12-23）轉述華潤隆地當日宣布：以4.39億元收購葵涌兩項酒店物業，即圳邊街15–19號旭逸酒店·荃灣（160房）及嘉慶路12號旭逸雅捷酒店（170房），合共330間客房，將納入旗下學生公寓品牌「博譽Brim Youth」，明年第二季起招租。此為成交表「旭逸酒店·荃灣＋Hotel Ease Access（葵涌）」（2026-09）同一交易；買方公布價4.39億與較早 The Standard（2026-09-24）媒體價4.40億並列，以買方公布為主、較早媒體價留作註腳。連同博譽首店（悅品酒店．荃灣，收購價9.53億元、583房、909宿位），華潤隆地稱葵涌學生公寓規模逾1,230個宿位，年內三項物業合共913房、投資近14億元。營運數據（華潤隆地公布，經香港01／The Standard 2026-12-23）：博譽首店自2026年8月中入伙以來出租率100%，整體房間平均租金約14,000元，約95%租客預繳全年租金；華潤隆地預料下一學年租金升2%至5%（預期，非成交租金）。成交表該項狀態由「媒體報導」改為「已公布」，並移除「買家待確認」。",
+      "source": "香港01／星島頭條／The Standard（轉述華潤隆地公布）2026-12-23",
+      "url": "https://www.hk01.com/%E5%9C%B0%E7%94%A2%E6%A8%93%E5%B8%82/60425008/%E8%8F%AF%E6%BD%A4%E9%9A%86%E5%9C%B0%E5%B9%B4%E5%85%A7%E7%B4%AF%E6%93%B2%E8%BF%9114%E5%84%84%E6%8A%95%E8%B3%87%E5%AD%B8%E7%94%9F%E5%AE%BF%E8%88%8D-%E6%96%99%E4%B8%8B%E4%B8%80%E5%AD%B8%E5%B9%B4%E7%A7%9F%E9%87%91%E5%8F%AF%E5%8D%875",
+      "url2": "https://www.stheadline.com/realtime-property/3651122/%E8%8F%AF%E6%BD%A4%E9%9A%86%E5%9C%B0%E6%96%A5439%E5%84%84%E6%94%B6%E8%B3%BC%E8%91%B5%E6%B6%8C%E5%85%A9%E9%85%92%E5%BA%97-%E6%94%B9%E8%A3%9D%E5%AD%B8%E7%94%9F%E5%AE%BF%E8%88%8D-%E6%B6%89330%E5%80%8B%E5%AE%A2%E6%88%BF%E6%98%8E%E5%B9%B4%E6%AC%A1%E5%AD%A3%E8%B5%B7%E6%8B%9B%E7%A7%9F",
+      "url2_label": "星島頭條 2026-12-23",
+      "url3": "https://www.thestandard.com.hk/property/article/352153/CR-Longdation-buys-two-Kwai-Chung-hotels-for-439m-to-convert-into-student-housing",
+      "url3_label": "The Standard 2026-12-23",
+      "source_date": "2026-12-23",
+      "source_date_label": "香港01、星島頭條、The Standard 2026-12-23",
+      "bucket": "成交",
+      "tags": [
+        "買方公布",
+        "成交表更新"
+      ],
+      "deal_ids": [
+        "deal-202609-cr-ease"
+      ],
+      "auto": false,
+      "single_source": false
+    },
+    {
+      "id": "news-20261223-waiyip163-followup",
+      "date": "2026-12-23",
+      "date_label": "2026年12月23日",
+      "title": "觀塘偉業街163號悅品海景酒店：近19億洽購至尾聲、料改學宿 vs 約19.8億轉予中國信達旗下（報道並列；待核實）",
+      "summary": "香港經濟日報（2026-12-23）稱，觀塘偉業街悅品海景酒店全幢早前招標，獲財團以近19億洽購至尾聲，涉598間房、每間約318萬元，料新買家改裝學生宿舍。觀點網（2026-12-23）稱獲財團出價近19億港元洽購、料短期內售出，市場人士指洽購財團包括中資，料購入後改裝為學生宿舍。香港01（2026-12-23）則稱該酒店最新以約19.8億元易手，呎價約8,192元、平均每房約331萬元，市場消息指新買家為南洋商業銀行母企中國信達旗下公司，不排除屬同系內部轉讓；該報道未提及改建學生宿舍。作價並列：近19億（香港經濟日報、觀點網）／約19.8億（香港01），不作平均。各報道均屬市場消息，未見賣方、買家或代理公告，亦未見土地註冊處紀錄，入「待核實線索」，不入成交表。",
+      "source": "香港經濟日報／觀點網／香港01 2026-12-23",
+      "url": "https://paper.hket.com/article/4245230/%E8%A7%80%E5%A1%98%E6%82%85%E5%93%81%E6%B5%B7%E6%99%AF%E9%85%92%E5%BA%97%20%E7%8D%B219%E5%84%84%E6%B4%BD%E8%87%B3%E5%B0%BE%E8%81%B2",
+      "url2": "https://www.guandian.hk/article/20261223/10105673.html",
+      "url2_label": "觀點網 2026-12-23",
+      "url3": "https://www.hk01.com/%E5%9C%B0%E7%94%A2%E6%A8%93%E5%B8%82/60424967/%E5%8D%97%E5%95%86%E8%A7%80%E5%A1%98%E5%81%89%E6%A5%AD%E8%A1%97%E9%85%92%E5%BA%97-%E5%82%B319-8%E5%84%84%E8%BD%89%E4%BA%88%E6%AF%8D%E4%BC%81%E4%B8%AD%E5%9C%8B%E4%BF%A1%E9%81%94-%E9%84%A7%E6%88%90%E6%B3%A2%E6%9B%BE%E6%8C%81%E6%9C%89",
+      "url3_label": "香港01 2026-12-23",
+      "source_date": "2026-12-23",
+      "source_date_label": "香港經濟日報、觀點網、香港01 2026-12-23",
+      "bucket": "其他",
+      "tags": [
+        "待核實",
+        "市場消息"
+      ],
+      "auto": false,
+      "single_source": false
+    },
+    {
+      "id": "news-20261223-moetown-buyer-no-conversion",
+      "date": "2026-12-23",
+      "date_label": "2026年12月23日",
+      "title": "上環MOETOWN酒店跟進：香港01稱蔡志忠以2億接貨 表明維持酒店營運、不改學生宿舍（單一來源）",
+      "summary": "香港01（2026-12-23，單一來源）稱，上環高陞街11至13號MOETOWN全幢酒店於上月底以2億元由銀主售出，較今年中指引價3.6億元低約44.4%，呎價約6,662元、平均每房約444萬元；新買家以「金亞管理有限公司」登記，董事為資深投資者蔡志忠。蔡志忠接受傳媒查詢時表示，雖然物業具備改裝學生宿舍條件，但為省卻改裝成本並看好酒店後市，將維持酒店營運作長線收租。此前香港01、信報（2026-12-03）稱市傳約2億銀主售出、買家未披露。買家已表態不改學生宿舍；未見交易方或代理公告，仍列待核實線索，不入成交表。",
+      "source": "香港01 2026-12-23",
+      "url": "https://www.hk01.com/%E5%9C%B0%E7%94%A2%E6%A8%93%E5%B8%82/60425003/%E9%8A%80%E4%B8%BB%E5%8A%8845-%E6%B2%BD%E4%B8%8A%E7%92%B0moetown%E9%85%92%E5%BA%97-%E8%94%A1%E5%BF%97%E5%BF%A0%E6%96%A52%E5%84%84%E6%8E%A5%E8%B2%A8-%E6%8B%92%E6%94%B9%E5%AD%B8%E7%94%9F%E5%AE%BF%E8%88%8D",
+      "source_date": "2026-12-23",
+      "source_date_label": "香港01 2026-12-23",
+      "bucket": "其他",
+      "tags": [
+        "待核實",
+        "單一來源"
+      ],
+      "auto": false,
+      "single_source": true
+    },
     {
       "date": "2026-12-23",
       "date_label": "2026年12月23日",
@@ -22,72 +87,6 @@
       "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQRmFURFNOX2phN09sMXF5RVVxVExRWDh0ZnhCLXQ2aU1BenlIS3FaZEhHM0Z4OTFxZi14enpzb0JTcm5FbHh2RDdBT3FRQnhUWU53Zlg3cDhIZmJxb0ZlaHlGdlIzZ2dPXzVpUUpWNEFiMzROcTQyZ1FwV2VoSjFReFlFLTkxdHRseUp6VFlaT0p6WEVhZjBGRFdCR19mX3BYMDVqUkdoTDJNSDVBT0lYODlscGdmenNTd3JPOThGYWdCcndVTWU4Zk9tUVUxRWJQci1UVzMtOThwRHRZSWpUZGdWYTNVbzl3b0xtNzMwWEh5djRGWUtLRkxVcEkyVTdZOXN1S2ZZRlBzYWVkMDF0TE04Nkc0WlFKaFh2REpINVprNXphUHVLQi05MjRVRzRBSXBNUHhiTzVZVmMwSVh1bHpiRVhVTUFGNkh5WG1aeWQ1X3JXbUE?oc=5",
       "source_date": "2026-12-23",
       "source_date_label": "香港01 2026-12-23",
-      "auto": true
-    },
-    {
-      "date": "2026-12-24",
-      "date_label": "2026年12月24日",
-      "title": "華潤隆地4.39億收購葵涌兩酒店改建學生公寓",
-      "summary": "自動收錄標題，開連結核對原文。成交金額未核實前不會寫入成交表。",
-      "source": "信報網站",
-      "url": "https://news.google.com/rss/articles/CBMiywNBVV95cUxNSE5iSlM1SE5UM096MXZXLWNnTXVJbWxVcWZWZzgzVW1xWEV4NHRDMzJCc3hKdlhiQXczV0FpSElxc0ZkRXVFczc5MTJaZ3liN3doVnB3VWtMQ080bXZwSl90SGxiMWZwOFVURWtXS2Y4S1RESV9PdXhqN0RwTnRta3Y4dUlTdFVzaVpiSkh4bmNSWENpRzhsNURwN2ozc2ZnMkZEczhUMTFpM3NLSGxzc0VVVE9TOGlvUlowUXh0dl8wSXJ3UXR1YnhKYmRBNFg1VjJNbEpGYkYzdS1PVXU5TlRHZXRXYnNxWFdXRWVzT3RDM0pndU5wZlZ4RmtYV0RCTHRXNTZlVGRpVzFvWngxa05uVjJBUGdMWldaY1hpWXNlc3VucTdqY2VLUmZsOGxHd1A0ZjQ4UzlXLUpiaEZKZTljRkt5SlA3ZGJLdkdwMkdpOHY0Xy1QemxDcmp6eU40ZHZUSzZhZVFvVVhqQWNCa3Z1XzRST2lwNVV2aHJabVByd3VuZHd0QmJ5bUFDLURyTlhSRDE3ZVRhcV9sNlpsSGkzN21YU1ZRdllpazZJcVd3eFNWYjY2MVpGcTVRX0NkYlc4RXVIRjlIV3M?oc=5",
-      "source_date": "2026-12-24",
-      "source_date_label": "信報網站 2026-12-24",
-      "auto": true
-    },
-    {
-      "date": "2026-12-17",
-      "date_label": "2026年12月17日",
-      "title": "高力：香港學生宿舍物業今年錄14宗交易 涉約91.93億港元",
-      "summary": "自動收錄標題，開連結核對原文。成交金額未核實前不會寫入成交表。",
-      "source": "觀點網",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9CYWt3MmIzQ1d3TGFSazEzRTZwYkcyV1MyTXMwNUJmejR1QWw3TXZaLVNIczFkVE9BeU8yQ0lXOC1YQ3JKeTUtMkpRRFNaR3p4Q01fUnQ2NE9CTlkyWUR4d3c0RW8?oc=5",
-      "source_date": "2026-12-17",
-      "source_date_label": "觀點網 2026-12-17",
-      "auto": true
-    },
-    {
-      "date": "2026-12-23",
-      "date_label": "2026年12月23日",
-      "title": "華潤隆地年內累擲近14億投資學生宿舍 料下一學年租金可升5%",
-      "summary": "自動收錄標題，開連結核對原文。成交金額未核實前不會寫入成交表。",
-      "source": "香港01",
-      "url": "https://news.google.com/rss/articles/CBMipwNBVV95cUxPZmZhcG9NNVdnMi1IRjUyenhweEU1Y2pXTksxTWxwYVVBRlJBbEZPQzZYMkNvQ3RQM01FRWFNTUZNZHRvTEtqVWhIZGlMWFR4aHRvcUZ1RWFqbjZRVmxhdjVobVJTNUdhSERoUWw4dm9nRFdrZGVxV0FQb0pEX29MVnllXzR5NlJ5MjNhTWJYMmZIcHNMQ3cyT3ltUUxjc2s1Rk0wVXZYVDk1Z0M3a2lBbXJLWnM4eEFicVV0ZmMzUUJqdG9YeFRYUEp2YVc1MlpNUXNzaFZwTDdEZkw3cEVST0FySF9Xc2xFY2VXV3VwZ0g5US1WSlVVb2gtWGJocmNwdWNibmUwQWh6cHJKOHNpQUtoSjVZWDZBVmVTQXBWMzVnWlZpNVZldUJleWdPbklPaEZjajQ3a3ZpMHdBNnloTmRJRUEzaXZpMENCVF9lNVNXWGcxWFR4dTBPd3lpVmpGODlWRDk0ZVlPOWhLamdSeVBfOGJBMHRFNDkyQ0dmc1pkX3A5dWduOTdkam15SmVya2x0V2hObGMtV0V1TUtwNlBERHBoY2c?oc=5",
-      "source_date": "2026-12-23",
-      "source_date_label": "香港01 2026-12-23",
-      "auto": true
-    },
-    {
-      "date": "2026-12-22",
-      "date_label": "2026年12月22日",
-      "title": "宿位缺口持續 香港今年56宗改建學生宿舍成交",
-      "summary": "自動收錄標題，開連結核對原文。成交金額未核實前不會寫入成交表。",
-      "source": "香港商报",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAtVVZDaUVKN3dFb0M0NmlTdkZsZFVIMy1RbFF1UjlXSUVnZDJ4UTZaekFhUDVkUEZlMGpjMm04UHlJY1EyaHBybUZUcE1zOGRiVVpNY09xZ3hlZFFLbGlaNGZyNWFDQ3F1M204UWluckRfYzZrNlZHeE81VQ?oc=5",
-      "source_date": "2026-12-22",
-      "source_date_label": "香港商报 2026-12-22",
-      "auto": true
-    },
-    {
-      "date": "2026-12-22",
-      "date_label": "2026年12月22日",
-      "title": "高力：香港2027年教育物業投資趨審慎 學生宿舍缺口逾10萬",
-      "summary": "自動收錄標題，開連結核對原文。成交金額未核實前不會寫入成交表。",
-      "source": "dotdotnews",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1KMmR3VnNvQS10YzEwd0tIWjE2eEJSRmJQVGs1ZnhJQ19nMXFMbGJkckIyVm85cEk1MER5UTdyczRobWFTLTNnQkRTU25lbVBndUc5Vm1zbi1jRGZFSUc4TUFkMlhYdnhoZGRNN2pHTm5sR1FCTXZYWF9B?oc=5",
-      "source_date": "2026-12-22",
-      "source_date_label": "dotdotnews 2026-12-22",
-      "auto": true
-    },
-    {
-      "date": "2026-12-10",
-      "date_label": "2026年12月10日",
-      "title": "香港學生公寓再升溫：傳美資PE 20億港元洽購沙田萬怡酒店",
-      "summary": "自動收錄標題，開連結核對原文。成交金額未核實前不會寫入成交表。",
-      "source": "觀點網",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0tRUQ0WmNmR05qU042RjZtYkpNbzl2cUtaaVJVQmhmTnlLWE1DdjAwSHYtajU2Z2QzWEZKUWdWTGljdktrQ3lGYm5DZWdOU25seTV3NEMtVU9DeTBRY3ZxeFVn?oc=5",
-      "source_date": "2026-12-10",
-      "source_date_label": "觀點網 2026-12-10",
       "auto": true
     },
     {
@@ -167,7 +166,7 @@
       "date": "2026-12-18",
       "date_label": "2026年12月18日",
       "title": "地政總署公布沙田市地段第624號小瀝源學生宿舍用地招標：12月24日開始、2027年1月22日截標（招標非成交）",
-      "summary": "政府新聞公報（2026-12-18）：地政總署公布，將公開招標出售沙田小瀝源源順圍與源康街交界的沙田市地段第624號，指定作學生宿舍發展。招標於2026年12月24日開始，2027年1月22日截標。地盤面積約1,100.2平方米；最低及最高樓面面積分別為6,272平方米及10,451.9平方米。賣地文件將於12月24日上載地政總署網頁，招標詳情同日刊憲。香港01（2026-12-20，單一來源）稱綜合市場估值3.4億至5.6億元、每呎樓面地價約3,000至5,000元，並稱料可提供約600個宿位；屬市場估值及估算，非成交價，亦不入成交表。取代自動收錄的香港商報 RSS 標題項。",
+      "summary": "政府新聞公報（2026-12-18）：地政總署公布，將公開招標出售沙田小瀝源源順圍與源康街交界的沙田市地段第624號，指定作學生宿舍發展。招標於2026年12月24日開始，2027年1月22日截標。地盤面積約1,100.2平方米；最低及最高樓面面積分別為6,272平方米及10,451.9平方米。賣地文件將於12月24日上載地政總署網頁，招標詳情同日刊憲。香港01（2026-12-20，單一來源）稱綜合市場估值3.4億至5.6億元、每呎樓面地價約3,000至5,000元，並稱料可提供約600個宿位；屬市場估值及估算，非成交價，亦不入成交表。取代自動收錄的香港商報 RSS 標題項。 跟進：Mingtiandi（2026-12-23）引述估值：Vincorn Consulting and Appraisal 董事總經理 Vincent Cheung 估4.8億至5.1億元，CHFT Advisory and Appraisal 的 Bobby Mak 估3.6億至4.28億元；與香港01（2026-12-20）綜合市場估值3.4億至5.6億並列，均屬市場估值，非成交價。招標於2026年12月24日開始。",
       "source": "地政總署（政府新聞公報）2026-12-18",
       "url": "https://www.info.gov.hk/gia/general/202612/18/P2026121800556.htm",
       "url2": "https://www.hk01.com/%E5%9C%B0%E7%94%A2%E6%A8%93%E5%B8%82/60423519/%E9%A6%96%E5%B9%85%E5%AD%B8%E7%94%9F%E5%AE%BF%E8%88%8D%E7%94%A8%E5%9C%B0%E7%99%BB%E5%A0%B4-%E6%B2%99%E7%94%B0%E5%B0%8F%E7%80%9D%E6%BA%90%E5%9C%B0%E7%9A%AE%E5%91%A8%E5%9B%9B%E6%8B%9B%E6%A8%99-%E4%BC%B0%E5%80%BC3-4%E5%84%84%E8%B5%B7",
